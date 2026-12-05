@@ -150,3 +150,5 @@ It faces the door rather than the chair, for two reasons. The question it answer
 The Gate 4 exit test is what this display was built for: walk in, out and back, reading the result from the doorway. Then Gate 5 puts the decision where a building can use it: an MQTT message, a BACnet object (occupied / vacant, and confidence), and a panel in the same InfluxDB and Grafana stack my other sensors already feed.
 
 The code, the dataset and the full lab notes, including every fault above in more detail, are on GitHub: [mapfumo/camera-free-occupancy](https://github.com/mapfumo/camera-free-occupancy).
+
+*Next: [Part 4: One Bump, a Re-Recorded Dataset, and a Pass](/posts/2026/december/camera-free-occupancy-part-4-one-bump-and-a-redo/).*
