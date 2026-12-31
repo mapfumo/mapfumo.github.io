@@ -163,3 +163,5 @@ Both limits are in the README now: one viewpoint, and a hot room weakens the the
 Gate 5 takes the decision off the screen and puts it where a building can use it: an MQTT message, into the same InfluxDB and Grafana stack my other sensors already feed, plus a minimal set of BACnet objects (occupied / vacant, and confidence). I'm keeping it deliberately small. A Grafana panel showing my desk going occupied and vacant, live, is the point. Then a few days of just leaving it running.
 
 The code, both datasets and the full lab notes for every round are on GitHub: [mapfumo/camera-free-occupancy](https://github.com/mapfumo/camera-free-occupancy).
+
+**Next:** [Part 5: Into Grafana and BACnet, Then Back Up the Pole](/posts/2026/december/camera-free-occupancy-part-5-into-the-building-and-back-up-the-pole/).
